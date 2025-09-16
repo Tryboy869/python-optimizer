@@ -628,7 +628,7 @@ Content-Type: application/json
                 html += `
                         <div class="text-center pt-4 border-t">
                             <p class="text-sm text-gray-600 mb-2">Want to implement these optimizations?</p>
-                            <a href="mailto:nexusstudio100@gmail.com?subject=Python Optimization Implementation Help&body=Hi! I used your API to analyze my code and would like help implementing the optimizations.%0A%0ACode analyzed:%0A${encodeURIComponent(code)}" 
+                            <a href="mailto:nexusstudio100@gmail.com?subject=Python Optimization Implementation Help&body=Hi! I used your API to analyze my code and would like help implementing the optimizations." 
                                class="text-blue-600 hover:underline text-sm">
                                📧 Get Implementation Support
                             </a>
